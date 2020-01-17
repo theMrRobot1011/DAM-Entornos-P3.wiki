@@ -1,0 +1,1 @@
+Mejora 2 Calcular mediana: En este punto de mejora realizaremos una formula con al menos un array que nos calculara la mediana de los números escogidos por los desarrolladores, el método nos deberá devolver una variable llamada "med".
