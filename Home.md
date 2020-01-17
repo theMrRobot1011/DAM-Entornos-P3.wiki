@@ -8,3 +8,5 @@ En este proyecto realizaremos una serie de mejoras sobre la base recogida, las m
 [Array3](https://github.com/theMrRobot1011/DAM-Entornos-P3/wiki/Array3)
 ## Números
 [Número](https://github.com/theMrRobot1011/DAM-Entornos-P3/wiki/Numero)
+## String
+[String](https://github.com/theMrRobot1011/DAM-Entornos-P3/wiki/String)
