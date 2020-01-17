@@ -1,1 +1,1 @@
-# Mejora 1 Calcular máximo: En este punto de mejora realizaremos una formula con 
+Mejora 1 Calcular máximo: En este punto de mejora realizaremos una formula con al menos un array que nos calculara el máximo de los números escogidos por los desarrolladores, el método nos deberá devolver una variable llamada "max".
