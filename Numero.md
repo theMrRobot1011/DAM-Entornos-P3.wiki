@@ -1,3 +1,3 @@
-Mejora 1 Calcular si es primo : Crearemos un método en el cual nos indicara los números primos que encuentren, que nuestros desarrolladores introduzcan, usaremos  boolean y while. Nos devolverá una variable llamada "prim".
+Mejora 4 Calcular si es primo : Crearemos un método en el cual nos indicara los números primos que encuentren, que nuestros desarrolladores introduzcan, usaremos  boolean y while. Nos devolverá una variable llamada "prim".
 
-Mejora 2 Calcular factorial : Crearemos un método en el cual nos indicara el factorial del numero/numeros que nuestros desarrolladores introduzcan, usaremos for. Nos devolverá una variable llamada "fact".
+Mejora 5 Calcular factorial : Crearemos un método en el cual nos indicara el factorial del numero/numeros que nuestros desarrolladores introduzcan, usaremos for. Nos devolverá una variable llamada "fact".
