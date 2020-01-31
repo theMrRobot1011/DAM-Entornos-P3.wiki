@@ -1,3 +1,3 @@
-Mejora 1 Calcular longitud de un nombre: Realizaremos un método en el cuál usarémos un string que recorrerá el nombre introducido por nuestros desarrrolladores, y nos devolverá la longitud de dicho nombre, nos devolverá una variable llamada "longi".
+Mejora 6 Calcular longitud de un nombre: Realizaremos un método en el cuál usarémos un string que recorrerá el nombre introducido por nuestros desarrrolladores, y nos devolverá la longitud de dicho nombre, nos devolverá una variable llamada "longi".
 
-Mejora 2 Escribir el nombre todo en mayúsculas y todo en minúsculas: Realizaremos un método en el cuál usarémos un string que recorrerá el nombre introducido por nuestros desarrrolladores, y nos devolverá EL nombre completo en letras mayúsculas y letras minúsculas, nos devolverá una variable llamada "mayusminus"
+Mejora 7 Escribir el nombre todo en mayúsculas y todo en minúsculas: Realizaremos un método en el cuál usarémos un string que recorrerá el nombre introducido por nuestros desarrrolladores, y nos devolverá EL nombre completo en letras mayúsculas y letras minúsculas, nos devolverá una variable llamada "mayusminus"
